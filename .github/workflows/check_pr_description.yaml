@@ -1,0 +1,22 @@
+name: PR Description
+
+on:
+  pull_request:
+    types: [opened, reopened, edited]
+
+jobs:
+  check-pr-description:
+    name: Check PR Description
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        name: Checkout Tools
+        with:
+          persist-credentials: false
+          sparse-checkout: /tools/
+          sparse-checkout-cone-mode: false
+
+      - name: Check Description
+        run: ./tools/check_pr_description.sh
