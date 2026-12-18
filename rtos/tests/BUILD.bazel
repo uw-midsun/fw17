@@ -1,6 +1,17 @@
 load("@rules_cc//cc:defs.bzl", "cc_library", "cc_test")
 
 cc_test(
+    name = "callback_tests",
+    timeout = "short",
+    srcs = ["callback_tests.cpp"],
+    deps = [
+        "//rtos:callbacks",
+        "//third_party/freertos",
+        "@googletest//:gtest_main",
+    ],
+)
+
+cc_test(
     name = "scheduler_tests",
     timeout = "short",
     srcs = ["scheduler_tests.cpp"],
