@@ -1,13 +1,14 @@
 load("@rules_cc//cc:defs.bzl", "cc_library", "cc_test")
 
-cc_library(
-    name = "freertos_test_hooks",
-    testonly = True,
-    srcs = ["freertos_test_hooks.cpp"],
-    linkstatic = True,
-    visibility = ["//rtos:__pkg__"],
-    deps = ["//third_party/freertos"],
-    alwayslink = True,
+cc_test(
+    name = "callback_tests",
+    timeout = "short",
+    srcs = ["callback_tests.cpp"],
+    deps = [
+        "//rtos:callbacks",
+        "//third_party/freertos",
+        "@googletest//:gtest_main",
+    ],
 )
 
 cc_test(
@@ -19,7 +20,6 @@ cc_test(
         "@platforms//os:linux",
     ],
     deps = [
-        ":freertos_test_hooks",
         "//rtos:scheduler",
         "//rtos:task",
         "//third_party/freertos",
@@ -32,7 +32,7 @@ cc_test(
     timeout = "short",
     srcs = ["task_tests.cpp"],
     deps = [
-        ":freertos_test_hooks",
+        "//rtos:callbacks",
         "//rtos:task",
         "@googletest//:gtest_main",
     ],
