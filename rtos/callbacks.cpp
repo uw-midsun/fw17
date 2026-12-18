@@ -1,4 +1,4 @@
-#include "rtos/hooks.h"
+#include "rtos/callbacks.h"
 
 #include <functional>
 #include <utility>

@@ -9,9 +9,9 @@ cc_library(
 )
 
 cc_library(
-    name = "hooks",
-    srcs = ["hooks.cpp"],
-    hdrs = ["hooks.h"],
+    name = "callbacks",
+    srcs = ["callbacks.cpp"],
+    hdrs = ["callbacks.h"],
     linkstatic = True,
     deps = ["//third_party/freertos"],
     alwayslink = True,
@@ -21,7 +21,7 @@ cc_library(
     name = "scheduler",
     hdrs = ["scheduler.h"],
     deps = [
-        ":hooks",
+        ":callbacks",
         ":task",
         "//third_party/freertos",
     ],

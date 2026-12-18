@@ -21,7 +21,7 @@ cc_test(
     timeout = "short",
     srcs = ["task_tests.cpp"],
     deps = [
-        "//rtos:hooks",
+        "//rtos:callbacks",
         "//rtos:task",
         "@googletest//:gtest_main",
     ],
