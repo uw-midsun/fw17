@@ -9,6 +9,8 @@ drive_inverter_app(
     ],
     deps = [
         "//boards/drive_inverter",
-        "@stm32g4xx-hal-driver//:stm32g4xx_hal",
+        "//drivers:gpio",
+        "//rtos:scheduler",
+        "//rtos:task",
     ],
 )
