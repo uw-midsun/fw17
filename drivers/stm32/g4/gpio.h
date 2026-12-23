@@ -6,7 +6,7 @@
 #include "drivers/gpio.h"
 #include "stm32g4xx_hal/stm32g4xx_hal.h"
 
-namespace midsun::drivers::stm32g4xx::gpio {
+namespace midsun::drivers::stm32::g4::gpio {
 
 enum class Pin {
   Pin0 = GPIO_PIN_0,
@@ -167,4 +167,4 @@ class OutputPin final : public midsun::drivers::gpio::OutputPin {
   GpioInstance instance_;
 };
 
-}  // namespace midsun::drivers::stm32g4xx::gpio
+}  // namespace midsun::drivers::stm32::g4::gpio

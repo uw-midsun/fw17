@@ -1,4 +1,4 @@
-#include "drivers/stm32g4xx/system.h"
+#include "drivers/stm32/g4/system.h"
 
 #include "stm32g4xx_hal.h"
 
@@ -11,8 +11,8 @@ void _init(void) {}
 void _fini(void) {}
 }
 
-namespace midsun::drivers::stm32g4xx::system {
+namespace midsun::drivers::stm32::g4::system {
 
 void Init() { HAL_Init(); }
 
-}  // namespace midsun::drivers::system
+}  // namespace midsun::drivers::stm32::g4::system
