@@ -1,10 +1,10 @@
 #include "boards/drive_inverter/drive_inverter.h"
 
-#include "drivers/stm32g4xx/gpio.h"
-#include "drivers/stm32g4xx/system.h"
+#include "drivers/stm32/g4/gpio.h"
+#include "drivers/stm32/g4/system.h"
 
 namespace {
-namespace stm = midsun::drivers::stm32g4xx;
+namespace stm = midsun::drivers::stm32::g4;
 
 struct BlinkyPin {
   static constexpr auto kPort = stm::gpio::Port::C;

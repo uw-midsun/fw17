@@ -9,7 +9,7 @@
 #include "drivers/crc.h"
 #include "stm32g4xx_hal/stm32g4xx_hal.h"
 
-namespace midsun::drivers::stm32g4xx::crc {
+namespace midsun::drivers::stm32::g4::crc {
 
 enum class InputInversionMode {
   None = CRC_INPUTDATA_INVERSION_NONE,
@@ -146,4 +146,4 @@ class Crc final : public midsun::drivers::Crc<typename Config::ReturnType> {
   CRC_HandleTypeDef handle_;
 };
 
-}  // namespace midsun::drivers::stm32g4xx::crc
+}  // namespace midsun::drivers::stm32::g4::crc

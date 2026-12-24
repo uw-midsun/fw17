@@ -8,7 +8,7 @@ cc_library(
     hdrs = ["drive_inverter.h"],
     deps = [
         "//drivers:gpio",
-        "//drivers/stm32g4xx:gpio",
-        "//drivers/stm32g4xx:system",
+        "//drivers/stm32/g4:gpio",
+        "//drivers/stm32/g4:system",
     ],
 )
